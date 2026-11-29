@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-i18n="about_meta_title">Про нас — Full belly Стрий</title>
+    <meta name="description" content="Дізнайтеся більше про кав'ярню Full belly на вулиці Львівській, 24а у Стрию.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <span class="logo-text">Full Belly</span>
+                <span class="logo-city" data-i18n="logo_city">Стрий</span>
+            </a>
+            <nav class="main-nav" id="mainNav">
+                <ul>
+                    <li><a href="index.html" data-i18n="nav_home">Головна</a></li>
+                    <li><a href="about.html" class="active" data-i18n="nav_about">Про нас</a></li>
+                    <li><a href="services.html" data-i18n="nav_services">Меню</a></li>
+                    <li><a href="gallery.html" data-i18n="nav_gallery">Галерея</a></li>
+                    <li><a href="contacts.html" data-i18n="nav_contacts">Контакти</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <div class="lang-switcher">
+                    <button class="lang-btn active" data-lang="uk">UA</button>
+                    <button class="lang-btn" data-lang="ru">RU</button>
+                    <button class="lang-btn" data-lang="en">EN</button>
+                </div>
+                <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main class="page-content">
+        <section class="page-header-section">
+            <div class="container">
+                <h1 data-i18n="about_page_title">Про кав'ярню Full belly</h1>
+                <p data-i18n="about_page_subtitle">Ваше улюблене місце для смачної кави та швидкого перекусу у Стрию</p>
+            </div>
+        </section>
+
+        <section class="about-details">
+            <div class="container">
+                <div class="about-grid">
+                    <div class="about-text-content">
+                        <h2 data-i18n="about_h2">Затишна атмосфера та смачна їжа</h2>
+                        <p data-i18n="about_p1">Ласкаво просимо до кав'ярні «Full belly», яка розташована за адресою вулиця Львівська, 24а у місті Стрий. Це чудове місце для тих, хто цінує якісну каву, смачні перекуси та затишну атмосферу.</p>
+                        <p data-i18n="about_p2">У нашому меню ви знайдете широкий вибір класичних кавових напоїв, ароматний чай, молочні коктейлі з натуральних ягід, а також ситні страви: гарячі хот-доги, соковиті бургери з котлетами власного виробництва, шаурму, кебаби, паніні та лаваші.</p>
+                        <p data-i18n="about_p3">Для любителів хрустких снеків ми пропонуємо картоплю фрі, нагетси, цибулеві кільця, сирні кульки та палички. Завітайте до «Full belly», щоб насолодитися улюбленими смаками та чудовим настроєм щодня!</p>
+                    </div>
+                    <div class="about-images-col">
+                        <div class="about-img-wrap">
+                            <img src="images/photo-02.jpg" alt="Фасад кафе Full belly у Стрию з вивіскою та вхідною групою" loading="lazy">
+                            <span class="img-caption" data-i18n="cap_facade">Фасад нашого закладу на вул. Львівській, 24а</span>
+                        </div>
+                        <div class="about-img-wrap">
+                            <img src="images/photo-08.jpg" alt="Зовнішній вигляд кафе Full belly у Стрию" loading="lazy">
+                            <span class="img-caption" data-i18n="cap_exterior">Зовнішній вигляд кафе Full belly у Стрию</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-container">
+            <div class="footer-col">
+                <h3>Full Belly</h3>
+                <p data-i18n="footer_desc">Затишна кав'ярня у центрі Стрия. Якісна кава та смачна їжа щодня.</p>
+            </div>
+            <div class="footer-col">
+                <h4 data-i18n="footer_nav_title">Навігація</h4>
+                <ul>
+                    <li><a href="index.html" data-i18n="nav_home">Головна</a></li>
+                    <li><a href="about.html" data-i18n="nav_about">Про нас</a></li>
+                    <li><a href="services.html" data-i18n="nav_services">Меню</a></li>
+                    <li><a href="gallery.html" data-i18n="nav_gallery">Галерея</a></li>
+                    <li><a href="contacts.html" data-i18n="nav_contacts">Контакти</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4 data-i18n="footer_contacts_title">Контакти</h4>
+                <p><strong data-i18n="lbl_address">Адреса:</strong> вулиця Львівська, 24а, Стрий, Львівська область</p>
+                <p><strong data-i18n="lbl_phone">Телефон:</strong> <a href="tel:+380964313861">+380 96 431 3861</a></p>
+                <p><strong data-i18n="lbl_hours">Графік:</strong> Пн-Сб: 09:00 - 22:00, Нд: 10:00 - 20:00</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2025 Full Belly, Стрий. <span data-i18n="all_rights">Всі права захищені.</span></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/script.js"></script>
+</body>
+</html>
