@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-i18n="menu_meta_title">Меню — Full belly Стрий</title>
+    <meta name="description" content="Меню кав'ярні Full belly у Стрию: кава, чай, бургери власного виробництва, шаурма, хот-доги, снеки та випічка.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <span class="logo-text">Full Belly</span>
+                <span class="logo-city" data-i18n="logo_city">Стрий</span>
+            </a>
+            <nav class="main-nav" id="mainNav">
+                <ul>
+                    <li><a href="index.html" data-i18n="nav_home">Головна</a></li>
+                    <li><a href="about.html" data-i18n="nav_about">Про нас</a></li>
+                    <li><a href="services.html" class="active" data-i18n="nav_services">Меню</a></li>
+                    <li><a href="gallery.html" data-i18n="nav_gallery">Галерея</a></li>
+                    <li><a href="contacts.html" data-i18n="nav_contacts">Контакти</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <div class="lang-switcher">
+                    <button class="lang-btn active" data-lang="uk">UA</button>
+                    <button class="lang-btn" data-lang="ru">RU</button>
+                    <button class="lang-btn" data-lang="en">EN</button>
+                </div>
+                <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main class="page-content">
+        <section class="page-header-section">
+            <div class="container">
+                <h1 data-i18n="menu_page_title">Наше Меню</h1>
+                <p data-i18n="menu_page_subtitle">Широкий вибір кавових напоїв, ситних страв та хрустких снеків</p>
+            </div>
+        </section>
+
+        <section class="menu-showcase">
+            <div class="container">
+                <!-- Featured Menu Photos -->
+                <div class="menu-visual-grid">
+                    <div class="menu-visual-item">
+                        <img src="images/photo-03.jpg" alt="Шаурма в кафе Full belly" loading="lazy">
+                        <span class="img-caption" data-i18n="cap_shawarma">Куряча або свиняча шаурма</span>
+                    </div>
+                    <div class="menu-visual-item">
+                        <img src="images/photo-04.jpg" alt="Меню напоїв Full belly" loading="lazy">
+                        <span class="img-caption" data-i18n="cap_drinks_menu">Асортимент кави та напоїв</span>
+                    </div>
+                </div>
+
+                <!-- Menu Category Filters / List -->
+                <div class="menu-categories-wrapper">
+                    <div class="menu-category">
+                        <h2 class="category-title" data-i18n="cat_drinks">Напої</h2>
+                        <div class="menu-items-list">
+                            <div class="menu-item-row">
+                                <span class="item-name" data-i18n="m_coffee">Кава з сиропом</span>
+                                <span class="item-dots"></span>
+                                <span class="item-price" data-i18n="price_in_cafe">Дізнатись у закладі</span>
+                            </div>
+                            <div class="menu-item-row">
+                                <span class="item-name" data-i18n="m_tea">Ароматний чай</span>
+                                <span class="item-dots"></span>
+                                <span class="item-price" data-i18n="price_in_cafe">Дізнатись у закладі</span>
+                            </div>
+                            <div class="menu-item-row">
+                                <span class="item-name" data-i18n="m_shake">Молочний коктейль з натуральних ягід</span>
+                                <span class="item-dots"></span>
+                                <span class="item-price" data-i18n="price_in_cafe">Дізнатись у закладі</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="menu-category">
+                        <h2 class="category-title" data-i18n="cat_mains">Основні страви</h2>
+                        <div class="menu-items-list">
+                            <div class="menu-item-row">
+                                <span class="item-name" data-i18n="m_shawarma">Шаурма куряча або свиняча</span>
+                                <span class="item-dots"></span>
+                                <span class="item-price" data-i18n="price_in_cafe">Дізнатись у закладі</span>
+                            </div>
+                            <div class="menu-item-row">
+                                <span class="item-name" data-i18n="m_kebab">Кебаб з куркою та свининою</span>
+                                <span class="item-dots"></span>
+                                <span class="item-price" data-i18n="price_in_cafe">Дізнатись у закладі</span>
+                            </div>
+                            <div class="menu-item-row">
+                                <span class="item-name" data-i18n="m_hotdog">Хот-дог</span>
+                                <span class="item-dots"></span>
+                                <span class="item-price" data-i18n="price_in_cafe">Дізнатись у закладі</span>
+                            </div>
+                            <div class="menu-item-row">
+                                <span class="item-name" data-i18n="m_burger">Чізбургер (з котлетою власного виробництва)</span>
+                                <span class="item-dots"></span>
+                                <span class="item-price" data-i18n="price_in_cafe">Дізнатись у закладі</span>
+                            </div>
+                            <div class="menu-item-row">
+                                <span class="item-name" data-i18n="m_panini">Паніні</span>
+                                <span class="item-dots"></span>
+                                <span class="item-price" data-i18n="price_in_cafe">Дізнатись у закладі</span>
+                            </div>
+                            <div class="menu-item-row">
+                                <span class="item-name" data-i18n="m_lavash">Лаваш</span>
+                                <span class="item-dots"></span>
+                                <span class="item-price" data-i18n="price_in_cafe">Дізнатись у закладі</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="menu-category">
+                        <h2 class="category-title" data-i18n="cat_bakery">Випічка</h2>
+                        <div class="menu-items-list">
+                            <div class="menu-item-row">
+                                <span class="item-name" data-i18n="m_croissant">Круасан з шинкою або куркою</span>
+                                <span class="item-dots"></span>
+                                <span class="item-price" data-i18n="price_in_cafe">Дізнатись у закладі</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="menu-category">
+                        <h2 class="category-title" data-i18n="cat_snacks">Снеки</h2>
+                        <div class="menu-items-list">
+                            <div class="menu-item-row">
+                                <span class="item-name" data-i18n="m_fries">Картопля фрі</span>
+                                <span class="item-dots"></span>
+                                <span class="item-price" data-i18n="price_in_cafe">Дізнатись у закладі</span>
+                            </div>
+                            <div class="menu-item-row">
+                                <span class="item-name" data-i18n="m_country_potatoes">Картопля по-селянськи</span>
+                                <span class="item-dots"></span>
+                                <span class="item-price" data-i18n="price_in_cafe">Дізнатись у закладі</span>
+                            </div>
+                            <div class="menu-item-row">
+                                <span class="item-name" data-i18n="m_nuggets">Нагетси</span>
+                                <span class="item-dots"></span>
+                                <span class="item-price" data-i18n="price_in_cafe">Дізнатись у закладі</span>
+                            </div>
+                            <div class="menu-item-row">
+                                <span class="item-name" data-i18n="m_cheese_sticks">Сирні палички</span>
+                                <span class="item-dots"></span>
+                                <span class="item-price" data-i18n="price_in_cafe">Дізнатись у закладі</span>
+                            </div>
+                            <div class="menu-item-row">
+                                <span class="item-name" data-i18n="m_cheese_balls">Сирні кульки / кульки моцарела</span>
+                                <span class="item-dots"></span>
+                                <span class="item-price" data-i18n="price_in_cafe">Дізнатись у закладі</span>
+                            </div>
+                            <div class="menu-item-row">
+                                <span class="item-name" data-i18n="m_onion_rings">Цибулеві кільця</span>
+                                <span class="item-dots"></span>
+                                <span class="item-price" data-i18n="price_in_cafe">Дізнатись у закладі</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="menu-category">
+                        <h2 class="category-title" data-i18n="cat_fish">Рибні страви</h2>
+                        <div class="menu-items-list">
+                            <div class="menu-item-row">
+                                <span class="item-name" data-i18n="m_fishburger">Фішбургери та рибні палички</span>
+                                <span class="item-dots"></span>
+                                <span class="item-price" data-i18n="price_in_cafe">Дізнатись у закладі</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-container">
+            <div class="footer-col">
+                <h3>Full Belly</h3>
+                <p data-i18n="footer_desc">Затишна кав'ярня у центрі Стрия. Якісна кава та смачна їжа щодня.</p>
+            </div>
+            <div class="footer-col">
+                <h4 data-i18n="footer_nav_title">Навігація</h4>
+                <ul>
+                    <li><a href="index.html" data-i18n="nav_home">Головна</a></li>
+                    <li><a href="about.html" data-i18n="nav_about">Про нас</a></li>
+                    <li><a href="services.html" data-i18n="nav_services">Меню</a></li>
+                    <li><a href="gallery.html" data-i18n="nav_gallery">Галерея</a></li>
+                    <li><a href="contacts.html" data-i18n="nav_contacts">Контакти</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4 data-i18n="footer_contacts_title">Контакти</h4>
+                <p><strong data-i18n="lbl_address">Адреса:</strong> вулиця Львівська, 24а, Стрий, Львівська область</p>
+                <p><strong data-i18n="lbl_phone">Телефон:</strong> <a href="tel:+380964313861">+380 96 431 3861</a></p>
+                <p><strong data-i18n="lbl_hours">Графік:</strong> Пн-Сб: 09:00 - 22:00, Нд: 10:00 - 20:00</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2025 Full Belly, Стрий. <span data-i18n="all_rights">Всі права захищені.</span></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/script.js"></script>
+</body>
+</html>
